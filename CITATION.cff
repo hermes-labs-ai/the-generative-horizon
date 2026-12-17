@@ -19,9 +19,10 @@ keywords:
   - "mechanistic interpretability"
 preferred-citation:
   type: article
+  status: preprint
   title: "The Generative Horizon: Applied Hermeneutics, Linguistic Attractors, and the Limits of Model Self-Report"
   authors:
-    - family-names: "Bosch Rodriguez"
+    - family-names: "Bosch"
       given-names: "Rolando"
       orcid: "https://orcid.org/0009-0005-4896-1112"
       affiliation: "Hermes Labs"
