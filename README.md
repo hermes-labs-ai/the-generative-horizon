@@ -43,6 +43,18 @@ assumed.
 - Hermes Labs hosted PDF:
   <https://hermes-labs.ai/papers/generative-horizon-applied-hermeneutics-ai-self-report.pdf>
 
+## Reading and teaching
+
+The [Author’s Note](https://hermes-labs.ai/research/the-generative-horizon#authors-note)
+traces the inquiry before AI-assisted composition and explains how Bosch
+directed AI systems to generate and extensively revise the prose. Bosch takes
+responsibility for the argument and its errors.
+
+The [PhilArchive record](https://philarchive.org/rec/BOSTGH) lists the preprint.
+For a 15-minute classroom discussion, [Same Words, Different Evidence](https://hermes-labs.ai/research/the-generative-horizon/lesson)
+asks students to compare two identical claims backed by different evidence.
+The synthetic exercise includes a printable worksheet and an instructor key.
+
 ## Files
 
 - `generative-horizon-applied-hermeneutics-ai-self-report.pdf` —
