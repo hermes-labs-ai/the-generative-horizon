@@ -7,6 +7,15 @@ at https://hermes-labs.ai/research/the-generative-horizon or cite the DOI direct
 
 For language-model agents, language is simultaneously an object of interpretation and a medium of generation. This paper calls that situated condition the generative horizon and develops recursive interpretive conditioning for cases in which one output is retained as context, memory, policy, evidence, or authorization and thereby changes the conditions of later interpretation and action. It does not attribute human historical consciousness, an inner observer, privileged access, or phenomenal awareness to a language model.
 
+## Run or teach the example
+
+- [Open in Colab](https://colab.research.google.com/github/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb) and select Runtime → Run all.
+- [Read the Python notebook](https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb).
+- [Same Words, Different Evidence, a 15-minute lesson](https://hermes-labs.ai/research/the-generative-horizon/lesson) · [Printable worksheet and instructor guide](https://hermes-labs.ai/research/the-generative-horizon/worksheet.pdf).
+- [Langstate demo](https://hermes-labs.ai/langstate) shows how a separate tool checks named strings after compression.
+
+In a hand-written adaptation of Figure 1, “Migration completed.” survives in all three records while exact field matches fall from 5/5 to 3/5 to 1/5. The counts illustrate information loss in constructed records. They provide no empirical estimate of model behavior or evidence of migration success.
+
 ## Canonical identity
 
 - Title: The Generative Horizon: Applied Hermeneutics, Linguistic Attractors, and the Limits of Model Self-Report
@@ -16,6 +25,7 @@ For language-model agents, language is simultaneously an object of interpretatio
 - Publication date: 2026-07-30
 - License: CC BY 4.0
 - Canonical HTML edition: https://hermes-labs.ai/research/the-generative-horizon
+- Author’s Note on AI-assisted composition: https://hermes-labs.ai/research/the-generative-horizon#authors-note
 - Hosted PDF: https://hermes-labs.ai/papers/generative-horizon-applied-hermeneutics-ai-self-report.pdf
 - Publication index entry: https://github.com/hermes-labs-ai/hermes-publications/tree/main/papers/generative-horizon
 - Repository: https://github.com/hermes-labs-ai/the-generative-horizon
@@ -33,6 +43,6 @@ line, or the unrelated `hermes-agent` project.
 
 ## Citation
 
-See CITATION.cff and CITATION.bib in this repository, or:
+The citation below uses the version DOI, as do CITATION.cff and CITATION.bib in this repository.
 
-Bosch, R. (2026). The Generative Horizon: Applied Hermeneutics, Linguistic Attractors, and the Limits of Model Self-Report. Zenodo. https://doi.org/10.5281/zenodo.21659633
+Bosch, R. (2026). The Generative Horizon: Applied Hermeneutics, Linguistic Attractors, and the Limits of Model Self-Report. Zenodo. https://doi.org/10.5281/zenodo.21659634

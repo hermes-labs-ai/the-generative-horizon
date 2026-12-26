@@ -50,7 +50,8 @@
     {
       "@type": "MediaObject",
       "encodingFormat": "application/pdf",
-      "name": "generative-horizon-applied-hermeneutics-ai-self-report.pdf"
+      "name": "generative-horizon-applied-hermeneutics-ai-self-report.pdf",
+      "contentUrl": "https://hermes-labs.ai/papers/generative-horizon-applied-hermeneutics-ai-self-report.pdf"
     },
     {
       "@type": "MediaObject",
@@ -61,6 +62,21 @@
       "@type": "MediaObject",
       "encodingFormat": "application/x-tex",
       "name": "generative-horizon-applied-hermeneutics-ai-self-report.tex"
+    }
+  ],
+  "url": "https://hermes-labs.ai/research/the-generative-horizon",
+  "subjectOf": [
+    {
+      "@type": "LearningResource",
+      "name": "The Generative Horizon · What survives a summary?",
+      "url": "https://github.com/hermes-labs-ai/research-playground/blob/22a00128633538ecdbf8b2bd55e046de1e836013/notebooks/horizon.ipynb",
+      "learningResourceType": "Jupyter notebook"
+    },
+    {
+      "@type": "LearningResource",
+      "name": "Same Words, Different Evidence",
+      "url": "https://hermes-labs.ai/research/the-generative-horizon/lesson",
+      "learningResourceType": "Classroom activity"
     }
   ]
 }
